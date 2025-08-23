@@ -1,0 +1,9 @@
+# dbt
+target/
+dbt_packages/
+logs/
+# Python venv (if you add one locally)
+.venv/
+# OS/Editor
+.DS_Store
+.vscode/
