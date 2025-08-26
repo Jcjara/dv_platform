@@ -18,3 +18,8 @@ models:
 # Define vars used in macros (default values)
 vars:
   source_system: "UNKNOWN"
+
+seeds:
+  dv_platform:
+    registry_entities:
+      +enabled: false
