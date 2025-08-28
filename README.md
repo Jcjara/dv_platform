@@ -11,7 +11,7 @@ Add to your analytics project’s `packages.yml`:
 
 ```yaml
 packages:
-  - git: "https://github.com/<you>/dv_platform.git"
+  - git: "https://github.com/Jcjara/dv_platform.git"
     revision: main
   - package: dbt-labs/dbt_utils
     version: ">=1.1.1,<2.0"
